@@ -59,8 +59,11 @@ Classifies customer support tickets using IBM watsonx AI.
 
 ---
 
-### 🧭 CareerPilot AI *(in progress)*
-A Streamlit application, currently being updated.
+### 🧭 CareerPilot AI
+A completed Streamlit application.
+
+- 🔐 User authentication
+- 🎨 Redesigned UI with dark theme
 
 `Python` `Streamlit`
 
@@ -110,7 +113,11 @@ A Streamlit application, currently being updated.
 
 ## 📊 Contribution Graph
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=vineetha0518&theme=tokyo-night)
+<p align="center">
+  <a href="https://github.com/vineetha0518">
+    <img src="https://ghchart.rshah.org/00C4FF/vineetha0518" width="100%" alt="Vineetha's GitHub contribution graph" />
+  </a>
+</p>
 
 ---
 
